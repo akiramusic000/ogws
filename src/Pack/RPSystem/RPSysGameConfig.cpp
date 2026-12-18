@@ -57,6 +57,7 @@ RPSysGameConfig::RPSysGameConfig(EGG::Heap* pHeap)
     mRPUtlPrint.set(false);
     mRPAudPrint.set(false);
 #endif
+
     mRPSndPrint.set(false);
     mRPUserPrint.set(false);
 
